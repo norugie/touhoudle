@@ -1,0 +1,28 @@
+{
+  "characters": [
+    {
+      "id": 8475683,
+      "name": "Reimu Hakurei",
+      "race": "Human",
+      "faction": "Hakurei Shrine",
+      "location_of_activity": "Hakurei Shrine",
+      "release_year": 1996
+    },
+    {
+      "id": 9238460,
+      "name": "Marisa Kirisame",
+      "race": "Human",
+      "faction": "Not affiliated",
+      "location_of_activity": "Forest of Magic",
+      "release_year": 1997
+    },
+    {
+      "id": 4567890,
+      "name": "Sakuya Izayoi",
+      "race": "Human",
+      "faction": "Scarlet Devil Mansion",
+      "location_of_activity": "Scarlet Devil Mansion",
+      "release_year": 2002
+    }
+  ]
+}
